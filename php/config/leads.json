@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Lay Suat",
+        "age": "40",
+        "email": "laysuat@gmail.com",
+        "course": "Java Programming",
+        "duration": "3 months"
+    },
+    {
+        "name": "Bridget Tham",
+        "age": "22",
+        "email": "thambridget@gmail.com",
+        "course": "Web Development",
+        "duration": "3 months"
+    },
+    {
+        "name": "Bridget Tham",
+        "age": "22",
+        "email": "thambridget@gmail.com",
+        "course": "CSS Styling",
+        "duration": "6 months"
+    }
+]

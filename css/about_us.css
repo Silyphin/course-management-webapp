@@ -1,0 +1,168 @@
+/* ------------------------------------ */
+/* Body Styling: Full-page background image and basic styles */
+/* ------------------------------------ */
+body {
+    background-image: url('../assets/images/misc/Animated Shape.svg'); /* Background image */
+    background-size: cover; /* Cover entire viewport */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat; /* Prevent image repetition */
+    background-attachment: fixed; /* Keep background fixed on scroll */
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ------------------------------------ */
+/* Section Styling: Basic section layout with padding and text alignment */
+/* ------------------------------------ */
+section {
+    padding: 3rem 1rem; 
+    text-align: center; /* Center align text */
+}
+
+section h2 {
+    color: #333; 
+    font-size: 2.5rem; 
+    margin-bottom: 2rem; /* Space below heading */
+    font-weight: bold;
+}
+
+/* ------------------------------------ */
+/* Mission Section: Includes background image with text and overlay */
+/* ------------------------------------ */
+section.mission {
+    position: relative; /* Relative positioning for overlay */
+    background-image: url('../assets/images/ui/Meeting-Agreeing.jpg'); /* Section background image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Fix background when scrolling */
+    padding: 5rem 1rem;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5); /* Add shadow to text for better readability */
+}
+
+/* Overlay Layer for Mission Section */
+section.mission::before {
+    content: ''; /* Empty content for pseudo-element */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Black overlay with 50% opacity */
+    z-index: 1; /* Ensure overlay stays behind text */
+}
+
+/* Mission Text Styling */
+section.mission h2,
+section.mission p {
+    color: white; 
+    position: relative; /* Ensures text appears above the overlay */
+    z-index: 2; /* Text above the overlay */
+}
+
+/* Paragraph styling in Mission section */
+.mission p {
+    font-size: 1.5rem;
+}
+
+/* ------------------------------------ */
+/* Info Grid: Layout for displaying information in grid boxes */
+/* ------------------------------------ */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive grid layout */
+    gap: 2rem; /* Space between grid items */
+    padding: 1rem;
+}
+
+/* Individual Info Box Styling */
+.info-box {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1); /* Light shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition on hover */
+    text-align: center;
+}
+
+/* Hover Effect for Info Boxes */
+.info-box:hover {
+    transform: translateY(-15px); /* Lift effect on hover */
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+}
+
+/* Icon styling in Info Box */
+.info-box i {
+    margin-bottom: 1.5rem;
+    color: #000; /* Icon color set to black */
+}
+
+/* Info Box Heading Styling */
+.info-box h3 {
+    color: #4CAF50; /* Green color to match theme */
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+/* Info Box Paragraph Styling */
+.info-box p {
+    font-size: 1.1rem;
+    color: #666; /* Darker gray text */
+    line-height: 1.6;
+}
+
+/* ------------------------------------ */
+/* Vision Section: Separate section with larger icon and centered text */
+/* ------------------------------------ */
+section.vision {
+    background-color: white; 
+    border-radius: 12px;
+    padding: 3rem;
+    margin-top: 2rem;
+    text-align: center;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1); /* Light shadow */
+}
+
+/* Icon Styling for Vision Section */
+section.vision i {
+    font-size: 6rem; /* Enlarge the icon */
+    color: #4CAF50; /* Green color */
+    margin-bottom: 1.5rem;
+}
+
+/* Heading Styling for Vision Section */
+section.vision h2 {
+    color: #333;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+/* Paragraph Styling for Vision Section */
+section.vision p {
+    color: #666; /* Darker text */
+    line-height: 1.8;
+    max-width: 800px; /* Limit the width of the text for better readability */
+    margin-left: auto;
+    margin-right: auto; /* Center text */
+}
+
+/* ------------------------------------ */
+/* Strategic Roadmap Section Styling: Similar to vision section */
+/* ------------------------------------ */
+.strategic-roadmap {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1); /* Light shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+/* Text Styling for Strategic Roadmap */
+.strategic-roadmap p {
+    font-size: 1.5rem;
+    padding-bottom: 5%;
+}

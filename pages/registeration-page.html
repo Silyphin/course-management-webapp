@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead Registration</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/registeration-page.css">
+    <script src="../js/main_page.js"></script>
+</head>
+<body>
+
+    <div id="header" class="header"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Empower Your Learning</h1>
+        <p>Join our courses and enhance your skills today.</p>
+        <button onclick="scrollToForm()">Get Started</button>
+    </section>
+
+    <!-- Promotion Image and Combined Text Section -->
+    <div class="promotion-image">
+        <div class="promo-content">
+            <div class="text-content">
+                <h2>Don't Think Too Much, Join Us Now</h2>
+                <p>Sign up for a free trial course today and experience our high-quality teaching. Enroll now and get 20% off on selected courses, or join the waitlist for upcoming promotions in AI, Data Science, and more!</p>
+            </div>
+            <div class="promo-image">
+                <img src="../assets/images/ui/Package.png" alt="Future Promo" class="package-image">
+            </div>
+        </div>
+    </div>  
+
+    <!-- Lead Registration Form -->
+    <div id="registration-form" class="container">
+        <h1>Register Now</h1>
+        <form id="leadForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="course">Select Course:</label>
+            <select id="course" name="course" required>
+                <option value="" disabled selected>Select Course</option>
+                <option value="Java Programming">Java Programming</option>
+                <option value="Python Programming">Python Programming</option>
+                <option value="Web Development">Web Development</option>
+                <option value="CSS Styling">CSS Styling</option>
+                <option value=".NET Framework">.NET Framework</option>
+                <option value="JavaScript Development">JavaScript Development</option>
+            </select>
+            
+            <label for="duration">Select Package:</label>
+            <select id="duration" name="duration" required>
+                <option value="" disabled selected>Select Duration</option>
+                <option value="3 months">3 months</option>
+                <option value="6 months">6 months</option>
+                <option value="Lifetime">Lifetime</option>
+            </select>
+    
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
+    <div id="footer" class="footer"></div>
+
+    <!-- Updated AJAX and Redirect Script -->
+    <script>
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Get form data
+            const name = document.getElementById('name').value.trim();
+            const age = document.getElementById('age').value;
+            const email = document.getElementById('email').value.trim();
+            const course = document.getElementById('course').value;
+            const duration = document.getElementById('duration').value;
+
+            // Validation checks
+            let validationPassed = true;
+            let errorMessage = '';
+
+            // Name validation: must be at least 3 characters
+            if (name.length < 3) {
+                validationPassed = false;
+                errorMessage += 'Name must be at least 3 characters long.\n';
+            }
+
+            // Age validation: must be between 18 and 100
+            if (age < 18 || age > 100) {
+                validationPassed = false;
+                errorMessage += 'Age must be between 18 and 100.\n';
+            }
+
+            // Email validation: must be a valid format
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                validationPassed = false;
+                errorMessage += 'Please enter a valid email address.\n';
+            }
+
+            // Course validation: must select a course
+            if (course === '') {
+                validationPassed = false;
+                errorMessage += 'Please select a course.\n';
+            }
+
+            // Duration validation: must select a duration
+            if (duration === '') {
+                validationPassed = false;
+                errorMessage += 'Please select a duration.\n';
+            }
+
+            // If validation fails, show an alert with the errors
+            if (!validationPassed) {
+                alert(errorMessage);
+                return;
+            }
+
+            // If validation passes, proceed to send form data
+            const formData = { name, age, email, course, duration };
+            console.log('Form Data:', formData);
+
+            // Send data via AJAX to the PHP server (form_submission.php)
+            const xhr = new XMLHttpRequest();
+            xhr.open('POST', '/DSC102 Project/form_submission.php', true);
+            xhr.setRequestHeader('Content-Type', 'application/json;charset=UTF-8');
+
+            xhr.onreadystatechange = function () {
+                if (xhr.readyState === 4) {
+                    console.log('Server Response:', xhr.responseText);
+                    if (xhr.status === 200) {
+                        const response = JSON.parse(xhr.responseText);
+                        if (response.status === 'success') {
+                            document.getElementById('leadForm').reset();
+                            window.location.href = 'success.html';  // Redirect to success page
+                        } else {
+                            alert(response.message);
+                        }
+                    } else {
+                        alert('Failed to submit data. Please try again.');
+                    }
+                }
+            };
+
+            // Send the form data as JSON
+            xhr.send(JSON.stringify(formData));
+        });
+    </script>
+
+</body>
+</html>

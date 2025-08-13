@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Page</title>
+    <link rel="stylesheet" href="../css/course_detail.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../js/main_page.js"></script>
+    <script src="../js/course_detail.js"></script>
+</head>
+<body>
+    <div id="header" class="header"></div>
+
+    <section class="course-header">
+        <img src="" id="course-image" alt="Course Image" class="course-image">
+    </section>
+    
+    <aside class="sidebar">
+        <ul>
+            <li class="tab-link" data-tab="curriculum">Curriculum</li>
+            <li class="tab-link" data-tab="instructor">Instructor</li>
+            <li class="tab-link" data-tab="schedule">Schedule</li>
+        </ul>
+    </aside>
+    
+    <section class="course-content">
+        <div id="curriculum" class="tab-content">
+            <h2>Curriculum</h2>
+            <p id="curriculum-content">Curriculum content here...</p>
+        </div>
+        <div id="instructor" class="tab-content">
+            <h2>Instructor</h2>
+            <div class="instructor-details">
+                <img id="instructor-image" src="" alt="Instructor Image" class="instructor-image">
+                <div class="instructor-info">
+                    <h3 id="instructor-name"></h3>
+                    <p><strong>Background:</strong> <span id="instructor-background"></span></p>
+                    <p><strong>Qualifications:</strong> <span id="instructor-qualifications"></span></p>
+                    <p><strong>Work Experience:</strong> <span id="instructor-experience"></span></p>
+                    <p><strong>Education:</strong> <span id="instructor-education"></span></p>
+                </div>
+            </div>
+        </div>
+        <div id="schedule" class="tab-content">
+            <h2>Schedule</h2>
+            <table id="schedule-table">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Time</th>
+                        <th>Course</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Rows will be populated by JS -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+    
+        <!-- FAQ Section (Separate from Tabs) -->
+        <div class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <button class="faq-question">How much time do I need to dedicate?</button>
+                <div class="faq-answer">
+                    <p>Typically, the course requires 4-6 hours per week.</p>
+                </div>
+            </div>
+    
+            <div class="faq-item">
+                <button class="faq-question">Can I access the course after it’s over?</button>
+                <div class="faq-answer">
+                    <p>Yes, all course materials are available for up to 12 months after completion.</p>
+                </div>
+            </div>
+    
+            <div class="faq-item">
+                <button class="faq-question">What kind of support is available?</button>
+                <div class="faq-answer">
+                    <p>You can reach out to the course instructor, join peer discussion forums, and access the 24/7 help desk.</p>
+                </div>
+            </div>
+    
+            <div class="faq-item">
+                <button class="faq-question">Is there a certificate provided?</button>
+                <div class="faq-answer">
+                    <p>Yes, upon successful completion of the course, you will receive a certificate.</p>
+                </div>
+            </div>
+    
+            <div class="faq-item">
+                <button class="faq-question">Can I get a refund if I’m not satisfied?</button>
+                <div class="faq-answer">
+                    <p>Yes, we offer a refund within the first two weeks of the course, no questions asked.</p>
+                </div>
+            </div>
+    
+            <div class="faq-item">
+                <button class="faq-question">How do I get in touch with my instructor?</button>
+                <div class="faq-answer">
+                    <p>You can contact your instructor through the course platform or via email during office hours.</p>
+                </div>
+            </div>
+        </div>
+    
+    
+    <div id="footer" class="footer"></div>
+
+</body>
+</html>

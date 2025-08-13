@@ -1,0 +1,294 @@
+/* Basic reset: Applies basic styles to remove default margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+
+}
+
+/* ------------------------------------ */
+/* Empowerment Section: Hero section with a background image and a call-to-action button */
+/* ------------------------------------ */
+.empowerment {
+    position: relative;
+    background-image: url('../assets/images/people/Computer_programmer.jpg'); /* Background image */
+    background-size: cover; /* Make the image cover the section */
+    background-position: center; /* Center the image */
+    text-align: center;
+    padding: 60px 20px;
+    height: 30%;
+    color: white;
+    overflow: hidden;
+}
+
+.empowerment::before {
+    content: ''; /* Overlay to darken the background image */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Semi-transparent black overlay */
+    z-index: 1;
+}
+
+.empowerment-text, 
+.empowerment-subtext, 
+.register-btn {
+    position: relative;
+    z-index: 2; /* Ensure text and button appear above the overlay */
+}
+
+.empowerment-text {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.empowerment-subtext {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.register-btn {
+    background-color: #e63946;
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Smooth hover effect */
+}
+
+.register-btn:hover {
+    background-color: #d62828;
+    transform: scale(1.05); /* Slight zoom on hover */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Add shadow on hover */
+}
+
+/* ------------------------------------ */
+/* Why Choose Us Section: Key features or advantages of the academy */
+/* ------------------------------------ */
+.why-choose-us-main{
+    background-image: url('../assets/images/backgrounds/cartoon-background.png');
+    position: relative;
+    background-size: cover; /* Make the image cover the section */
+    background-position: center; /* Center the image */
+    text-align: center;
+    overflow: hidden;
+}
+
+.why-choose-us {
+    background-color: #fff; /* Simple white background */
+    text-align: center;
+}
+
+.why-choose-us h2 {
+    font-size: 3rem; /* Increase font size */
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.why-choose-us p {
+    font-size: 1.4rem; /* Bigger text */
+    color: #666;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+/* Container for each item with space for text and image */
+.why-choose-us-container {
+    margin-top: 40px;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Flexbox for image and text alignment */
+.why-choose-us-item {
+    display: flex; /* Arrange image and text side by side */
+    align-items: center;
+    justify-content: space-between; /* Ensure image and text stay aligned */
+    padding: 40px 0;
+    border-bottom: 2px solid #eee; /* Light divider */
+}
+
+.why-choose-us-item:last-child {
+    border-bottom: none;
+}
+
+/* Text Section */
+.why-choose-us-item .text-content {
+    flex: 1; /* Take up available space */
+    padding-right: 40px; /* Add space between text and image */
+    text-align: left;
+}
+
+.why-choose-us-item h3 {
+    font-size: 2rem; /* Bigger title */
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.why-choose-us-item p {
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Image section */
+.why-choose-us-item img {
+    width: 300px; /* Set image size */
+    height: auto;
+    border-radius: 8px; /* Rounded corners for images */
+    object-fit: cover;
+}
+
+/* Responsive Design: Adjustments for smaller screens */
+@media screen and (max-width: 768px) {
+    .why-choose-us-item {
+        flex-direction: column; /* Stack text and image vertically on small screens */
+        text-align: center; /* Center-align for smaller screens */
+    }
+
+    .why-choose-us-item .text-content {
+        padding-right: 0;
+        padding-bottom: 20px; /* Add space between image and text on smaller screens */
+    }
+
+    .why-choose-us-item img {
+        width: 100%; /* Ensure image takes full width on small screens */
+        max-width: 500px;
+    }
+
+    .why-choose-us h2 {
+        font-size: 2.5rem;
+    }
+
+    .why-choose-us p {
+        font-size: 1.2rem;
+    }
+
+    .why-choose-us-item h3 {
+        font-size: 1.8rem;
+    }
+}
+
+
+/* ------------------------------------ */
+/* Lectures Section: Displays information about the academy's lecturers */
+/* ------------------------------------ */
+
+.lectures {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    text-align: center;
+    background-color: #efefef;
+}
+
+.lectures h2 {
+    padding-top: 1em;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 2px; /* Increase space between letters */
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.lecture-card-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; /* Ensure cards wrap on smaller screens */
+    padding: 10px;
+    gap: 20px;
+}
+
+.lecture-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    text-align: center;
+    width: 450px; /* Fixed width for cards */
+    transition: transform 0.3s ease;
+    margin: 10px;
+}
+
+.lecture-card:hover {
+    transform: translateY(-10px); /* Lift card on hover */
+}
+
+.lecture-img {
+    border-radius: 50%; /* Circular image */
+    width: 100px;
+    height: 100px;
+    object-fit: cover; /* Ensure image fits */
+    margin-bottom: 20px;
+}
+
+.lecture-card h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.lecture-card p {
+    color: #555;
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+/* ------------------------------------ */
+/* Button Styles: General styles for buttons used across sections */
+/* ------------------------------------ */
+.btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+.btn:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+}
+
+
+/* ------------------------------------ */
+/* Responsive Design: Adjustments for smaller screens */
+/* ------------------------------------ */
+@media screen and (max-width: 768px) {
+    .subjects-grid {
+        flex-direction: column; /* Stack subjects vertically on smaller screens */
+        gap: 20px;
+    }
+    .subject {
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .course-card {
+        flex: 0 0 45%; /* Two cards per row on medium screens */
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .course-card {
+        flex: 0 0 90%; /* Single card per row on small screens */
+    }
+}
+

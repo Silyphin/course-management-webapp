@@ -1,0 +1,231 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f2ecff;
+}
+
+/* Introduction Section */
+.introduction {
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Container */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 4%;
+}
+
+/* Flip Card Structure */
+.flip-card {
+    background-color: transparent;
+    width: 300px;
+    height: 400px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+}
+
+.flip-card-front {
+    background-color: #fff;
+    color: black;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.flip-card-back {
+    background-color:  #aa85ca;
+    color: white;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+/* Course Info Styling */
+.course-info {
+    position: absolute;
+    bottom: 0;
+    background-color: #aa85ca;
+    width: 100%;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+/* Centering Course Description */
+.course-description {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 40px; /* Adds space before the 'Learn More' button */
+}
+
+/* Learn More Button */
+.learn-more {
+    padding: 10px 20px;
+    background-color: white;
+    color: #aa85ca;
+    border: 2px solid #aa85ca;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    text-decoration: none;
+    margin-top: auto; /* Ensures the button stays at the bottom of the card */
+    align-self: center;
+}
+
+.learn-more:hover {
+    background-color: #aa85ca;
+    color: white;
+}
+
+/* Flip Card Image */
+.flip-card img {
+    width: 50%;
+    height: 60%;
+    margin-top: 20px;
+}
+.curriculum-item {
+    display: block; /* or flex */
+}
+
+/* Banner Section - Split Half Image, Half Text */
+.online-learning-banner {
+    display: flex;
+    height: 500px; /* Adjust height as needed */
+    background-color: #f5f5f5;
+}
+
+.banner-image {
+    flex: 1; /* Image takes up half the width */
+}
+
+.banner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the whole area without stretching */
+}
+
+.banner-text {
+    flex: 1; /* Text takes up the other half */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff; /* You can change this to match your design */
+    text-align: center;
+}
+
+.banner-text h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.banner-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Featured Courses Section */
+.featured-courses {
+    padding: 60px 0;
+    background-color: white;
+    text-align: center;
+}
+
+.featured-courses h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.course-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.how-it-works {
+    position: relative; /* Required to position the overlay */
+    padding: 80px 20px;
+    background-image: url('../assets/images/ui/Virtual-Meeting.jpg');
+    background-size: cover; /* Ensures the background covers the whole section */
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 50vh; /* Set the height to show 80% of the image */
+    text-align: center;
+    color: white;
+    overflow: hidden; /* Ensures no overflow beyond the section */
+}
+
+/* Overlay */
+.how-it-works::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black overlay */
+    z-index: 1; /* Places the overlay behind the content */
+}
+
+.how-it-works .content {
+    position: relative;
+    z-index: 2; /* Ensures content is above the overlay */
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    color: white;
+}
+
+.how-it-works h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.how-it-works p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #f0f0f0;
+}

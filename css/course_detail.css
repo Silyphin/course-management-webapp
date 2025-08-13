@@ -1,0 +1,191 @@
+/* Basic body styling */
+body {
+    background-color:#faf8ff;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern and clean font */
+    color: #333; /* Neutral text color */
+}
+
+/* Course header */
+.course-header {
+    text-align: center;
+    margin: 20px 0;
+}
+
+
+.course-image {
+    width: 600px; /* Slightly larger image */
+    border-radius: 15px; /* Rounded corners for a modern look */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px; /* Increase width */
+    float: left;
+    padding: 10px;
+    border-radius: 10px; /* Rounded corners */
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    background-color: #7d5ca6; /* A stronger purple */
+    color: white;
+    padding: 15px; /* Increase padding for larger click area */
+    cursor: pointer;
+    border-bottom: 1px solid #aa85ca;
+    font-size: 18px; /* Larger and easier-to-read font */
+    text-align: center;
+    border-radius: 5px;
+}
+
+.sidebar ul li:hover {
+    background-color: #5d3e7e; /* Slightly darker on hover */
+}
+
+.tab-link.active {
+    background-color: #c3a6ca; /* Keep active color */
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Course content */
+.course-content {
+    margin-left: 230px; /* Adjust for larger sidebar */
+    margin-right: 100px;
+    padding: 30px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); /* Increase shadow for depth */
+    border-radius: 10px; /* Rounded corners for content container */
+}
+
+.tab-content h2 {
+    font-size: 30px; /* Larger section headers */
+    color: #4a2b77; /* Matching the title color */
+    margin-bottom: 15px;
+}
+
+.tab-content p {
+    font-size: 18px; /* More readable font size */
+    line-height: 1.8;
+    color: #555; /* Softer text color */
+}
+
+/* Instructor section */
+.instructor-details {
+    display: block;
+    text-align: left;
+    margin-top: 30px;
+}
+
+.instructor-image {
+    width: 140px; /* Larger image */
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15); /* Stronger shadow */
+    border: 2px solid #e0e0e0;
+    margin: 0 0 20px 0;
+}
+
+.instructor-info {
+    text-align: left;
+    margin-left: 20px;
+}
+
+.instructor-info h3 {
+    font-size: 26px; /* Larger name font */
+    color: #4a2b77; /* Match overall theme */
+    margin-bottom: 10px;
+}
+
+.instructor-info p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+/* Schedule table */
+table {
+    width: 90%;
+    border-collapse: collapse;
+    font-size: 16px;
+
+}
+
+th, td {
+    padding: 12px 20px; /* Maintain padding for readability */
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #7d5ca6; /* Dark purple for headers */
+    color: white;
+    font-size: 18px; /* Bigger table headers */
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9; /* Softer alternating row color */
+}
+
+/* FAQ Section */
+.faq-section {
+    margin-top: 40px;
+    background-image: url('images/polka-dots.jpg');
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+.faq-section h2 {
+    font-size: 28px;
+    color: #4a2b77;
+    margin-bottom: 20px;
+}
+
+/* FAQ Item */
+.faq-item {
+    margin-bottom: 15px;
+}
+
+.faq-question {
+    width: 100%;
+    background-color: #796f85;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+    background-color: #5d3e7e;
+}
+
+.faq-answer {
+    padding: 15px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    display: none; /* Hide by default */
+    margin-top: 10px;
+}
+
+.faq-answer p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Animation for showing the answer */
+.faq-answer.show {
+    display: block;
+}

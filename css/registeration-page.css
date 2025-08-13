@@ -1,0 +1,245 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: linear-gradient(to right top, #ffffff, #efe7ff, #e6cdff, #e1b1ff, #e192fc);
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('images/empowerment.jpg'); /* Replace with a relevant image */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 5%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.hero button {
+    padding: 15px 30px;
+    background-color: #ff8000;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    color: white;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background-color: #e76b00;
+}
+
+/* Promotions Section */
+.promotions {
+    display: flex;
+    overflow-x: auto;
+    padding: 20px;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.promotion {
+    min-width: 300px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    flex-shrink: 0;
+}
+
+.promotion h2 {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.promotion p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Promotion Image Section with Flexbox */
+.promotion-image {
+    padding: 20px;
+    background-color: #ffffff; /* White background for the promotion image section */
+    border-radius: 10px;
+}
+
+.promo-content {
+    display: flex; /* Use flexbox to align text and image side by side */
+    align-items: center; /* Center-align the image and text vertically */
+    justify-content: space-between; /* Add space between the text and image */
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    gap: 20px; /* Add space between text and image */
+}
+
+/* Text content styling */
+.text-content {
+    flex: 1; /* Allow text content to take up remaining space */
+    padding: 20px;
+}
+
+.text-content h2 {
+    font-size: 1.8rem;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.text-content p {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Promo Image Styling */
+.promo-image {
+    flex: 1; /* Allow image to take up space beside the text */
+    display: flex;
+    justify-content: center;
+}
+
+.package-image {
+    width: 100%;
+    max-width: 700px; /* Set a maximum width for the image */
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Light shadow around the image */
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .promo-content {
+        flex-direction: column; /* Stack text and image vertically on smaller screens */
+        text-align: center; /* Center align the text */
+    }
+
+    .text-content {
+        padding: 10px; /* Reduce padding on smaller screens */
+    }
+
+    .package-image {
+        max-width: 90%; /* Reduce image width on smaller screens */
+    }
+}
+
+
+/* Registration Form Section */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+form {
+    margin-top: 20px;
+}
+
+form label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background-color: #ff8000;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    width: 100%;
+}
+
+form button:hover {
+    background-color: #e76b00;
+}
+
+
+/* Modal styles */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+}
+
+.modal-content {
+    background-color: #fefefe; /* White background */
+    margin: 15% auto; /* 15% from the top and centered */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 60%; /* Could be more or less, depending on screen size */
+    border-radius: 8px; /* Rounded corners */
+    text-align: center; /* Center the text */
+}
+
+.modal p {
+    font-size: 1.2rem; /* Font size for message */
+    color: #333; /* Darker text color */
+}
+
+.close-btn{
+    color: #aaa; /* Light gray color for close button */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: color 0.3s; /* Transition for color change */
+    font-size: 2rem ;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #333; /* Darker on hover */
+}
+/* Responsive Design for smaller screens */
+@media screen and (max-width: 768px) {
+    .promo-content {
+        flex-direction: column; /* Stack text and image vertically on smaller screens */
+        text-align: center;
+    }
+
+    .promo-image, .text-content {
+        width: 100%;
+    }
+
+    .package-image {
+        max-width: 100%;
+    }
+}

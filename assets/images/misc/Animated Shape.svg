@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="1440" height="560" preserveAspectRatio="none" viewBox="0 0 1440 560"><g mask="url(&quot;#SvgjsMask2485&quot;)" fill="none"><rect width="1440" height="560" x="0" y="0" fill="url(&quot;#SvgjsLinearGradient2486&quot;)"></rect><path d="M1258.189,408.971C1273.003,407.979,1284.322,397.164,1291.554,384.198C1298.565,371.629,1300.872,356.881,1294.419,344.017C1287.244,329.715,1274.19,317.801,1258.189,317.685C1242.029,317.568,1229.232,329.557,1221.035,343.484C1212.691,357.66,1207.947,374.948,1216.064,389.255C1224.263,403.707,1241.61,410.082,1258.189,408.971" fill="rgba(134, 119, 192, 0.32)" class="triangle-float3"></path><path d="M1141.3544631070058 313.1225076750717L1112.9324859513724 261.8479035870758 1050.2315683971951 330.1181713645237z" fill="rgba(134, 119, 192, 0.32)" class="triangle-float3"></path><path d="M575.5721783891934 544.5671563688815L557.07874084699 457.5623732800722 470.07395775818077 476.0558108222756 488.56739530038413 563.0605939110849z" fill="rgba(134, 119, 192, 0.32)" class="triangle-float2"></path><path d="M242.269100884405 427.4748423621057L191.3860851149804 346.0449952845553 160.83925380685457 478.35785813153024z" fill="rgba(134, 119, 192, 0.32)" class="triangle-float1"></path><path d="M1305.265,620.223C1352.64,619.799,1393.035,589.076,1416.387,547.854C1439.379,507.267,1444.369,457.238,1420.195,417.343C1396.772,378.688,1350.414,366.579,1305.265,364.466C1254.825,362.105,1196.608,362.685,1170.056,405.635C1142.684,449.911,1162.893,505.834,1190.642,549.875C1216.256,590.526,1257.219,620.653,1305.265,620.223" fill="rgba(134, 119, 192, 0.32)" class="triangle-float2"></path></g><defs><mask id="SvgjsMask2485"><rect width="1440" height="560" fill="#ffffff"></rect></mask><linearGradient x1="100%" y1="50%" x2="0%" y2="50%" gradientUnits="userSpaceOnUse" id="SvgjsLinearGradient2486"><stop stop-color="#0e2a47" offset="0"></stop><stop stop-color="rgba(204, 163, 210, 0.37)" offset="0"></stop></linearGradient><style>
+                @keyframes float1 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(-10px, 0)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float1 {
+                    animation: float1 5s infinite;
+                }
+
+                @keyframes float2 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(-5px, -5px)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float2 {
+                    animation: float2 4s infinite;
+                }
+
+                @keyframes float3 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(0, -10px)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float3 {
+                    animation: float3 6s infinite;
+                }
+            </style></defs></svg>

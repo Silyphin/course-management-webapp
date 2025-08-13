@@ -1,0 +1,139 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: linear-gradient(to right top, #e3a3c7, #e3b5d7, #e4c6e4, #e7d7ee, #ede7f5, #ebecfa, #eaf1fd, #ebf6ff, #d0f6ff, #adf8ff, #85faff, #5ffbf1);
+    margin: 0; /* Set the margin to 0 to remove the default browser margin */
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Table styling and centering */
+#admin-table{
+    margin-bottom: 30%;
+}
+
+table {
+    width: 70%;
+    text-align: center;
+    border-collapse: collapse;
+    margin: 20px auto; /* Center the table horizontally */
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #ff8000;
+    color: white;
+    font-weight: bold;
+}
+
+button {
+    padding: 8px 12px;
+    background-color: #ff8000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e76b00;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    table {
+        width: 90%; /* Adjust table width for smaller screens */
+    }
+
+    th, td {
+        padding: 10px; /* Adjust padding for smaller screens */
+    }
+}
+
+/* Edit Form Container */
+#edit-form-container {
+    max-width: 400px; /* Set a maximum width for the edit form */
+    margin: 20px auto; /* Center the form on the page */
+    background-color: white; /* White background for contrast */
+    padding: 20px; /* Add some padding for aesthetics */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+/* Edit Form Heading */
+#edit-form-container h2 {
+    text-align: center; /* Center the heading */
+    color: #333; /* Dark color for readability */
+}
+
+/* Form Styles */
+#edit-form label {
+    font-weight: 600; /* Make labels bold */
+    margin-bottom: 5px; /* Space between label and input */
+    display: block; /* Labels should take the full width */
+    color: #333; /* Dark color for labels */
+}
+
+#edit-name,
+#edit-age,
+#edit-email,
+#edit-course,
+#edit-duration {
+    width: 100%; /* Full width input */
+    padding: 10px; /* Add padding for comfort */
+    margin-bottom: 15px; /* Space between inputs */
+    border: 1px solid #ccc; /* Light border for inputs */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 1rem; /* Font size for inputs */
+    color: #333; /* Text color for inputs */
+}
+
+/* Save Changes Button */
+#edit-form button[type="submit"] {
+    background-color: #ff8000; /* Primary color */
+    color: white; /* Text color for buttons */
+    padding: 10px; /* Padding for comfort */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 1.2rem; /* Font size for button */
+    width: 100%; /* Full width button */
+}
+
+#edit-form button[type="submit"]:hover {
+    background-color: #e76b00; /* Darker shade on hover */
+}
+
+/* Cancel Button */
+#edit-form button[type="button"] {
+    background-color: #ccc; /* Neutral color for cancel */
+    color: black; /* Text color for cancel button */
+    padding: 10px; /* Padding for comfort */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 1.2rem; /* Font size for button */
+    width: 100%; /* Full width button */
+    margin-top: 10px; /* Space above cancel button */
+}
+
+#edit-form button[type="button"]:hover {
+    background-color: #b3b3b3; /* Darker shade on hover */
+}
+
+/* Responsive Design for Edit Form */
+@media screen and (max-width: 768px) {
+    #edit-form-container {
+        width: 90%; /* Adjust width for smaller screens */
+    }
+}

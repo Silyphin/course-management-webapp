@@ -1,0 +1,52 @@
+/* ------------------------------------ */
+/* Footer Styles */
+/* ------------------------------------ */
+footer {
+    background-color: #aa85ca; 
+    color: white; 
+    text-align: center; 
+    padding: 10px 20px;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.2); /* Light shadow above the footer */
+    font-size: 14px; 
+    display: flex;
+    flex-direction: column; /* Stack footer elements vertically */
+    align-items: center; /* Center align content horizontally */
+    width: 100%; /* Ensure footer takes full width of the page */
+    z-index: 10;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0; 
+    margin: 10px 0; /* Space between the list and other elements */
+    display: flex; /* Arrange list items horizontally */
+    justify-content: center; /* Center list items horizontally */
+}
+
+/* ------------------------------------ */
+/* Footer List Items */
+/* ------------------------------------ */
+footer ul li {
+    margin: 0 15px; /* Space between each list item */
+}
+
+/* ------------------------------------ */
+/* Footer Links */
+/* ------------------------------------ */
+footer ul li a {
+    color: white;
+    text-decoration: none; 
+}
+
+/* Footer Links Hover Effect */
+footer ul li a:hover {
+    text-decoration: underline; 
+}
+
+/* ------------------------------------ */
+/* Footer Info Text */
+/* ------------------------------------ */
+.footer-info {
+    margin-top: 10px; 
+    font-size: 12px; 
+}

@@ -1,0 +1,210 @@
+/* ------------------------------------ */
+/* Basic Reset: Resets default styles and applies global styles */
+/* ------------------------------------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif; /* Use Poppins or Arial font */
+}
+
+/* Body styling with background image */
+body {
+    background-image: url('../assets/images/misc/Animated Shape.svg'); /* Background image for entire page */
+    background-size: cover; /* Ensure the image covers the viewport */
+    background-position: center; /* Center the background image */
+    background-repeat: no-repeat; /* Prevent repetition of the image */
+    background-attachment: fixed; /* Fix background in place when scrolling */
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; /* Fallback font */
+}
+
+/* ------------------------------------ */
+/* Contact Section Styling */
+/* ------------------------------------ */
+.contact-section {
+    text-align: center; /* Center align text */
+    padding: 50px; /* Padding around the section */
+}
+
+/* Contact section header styling */
+.contact-section h1 {
+    font-size: 2.5rem; 
+    color: #333; 
+    margin-bottom: 10px; /* Space below heading */
+}
+
+/* Paragraph styling for contact section */
+.contact-section p {
+    font-size: 1.2rem; 
+    color: #666; 
+    margin-bottom: 30px; /* Space below paragraph */
+}
+
+/* ------------------------------------ */
+/* Contact Info Cards: Styling for contact information items */
+/* ------------------------------------ */
+.contact-info {
+    display: flex; 
+    justify-content: center; /* Center items horizontally */
+    gap: 20px; /* Space between items */
+    flex-wrap: wrap; /* Wrap items on smaller screens */
+}
+
+/* Individual contact info item styling */
+.contact-item {
+    background-color: #fff; 
+    border-radius: 12px; 
+    padding: 2rem;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1); /* Light shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover transition */
+    text-align: center; /* Center the text */
+}
+
+/* Hover effect for contact info items */
+.contact-item:hover {
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+/* Contact item heading */
+.contact-item h3 {
+    font-size: 1.2rem; 
+    color: #333; 
+    margin-bottom: 10px; /* Space below heading */
+}
+
+/* Contact item paragraph */
+.contact-item p {
+    color: #666; 
+    margin-bottom: 10px; /* Space below paragraph */
+}
+
+/* Styling for links in contact items */
+.contact-item a {
+    text-decoration: none; /* Remove underline from links */
+    color: #007bff; 
+    font-weight: 600; 
+    transition: color 0.3s; /* Smooth color transition on hover */
+}
+
+/* Hover effect for links in contact items */
+.contact-item a:hover {
+    color: #0056b3; /* Darker blue on hover */
+}
+
+/* ------------------------------------ */
+/* Map Container: Placeholder for a map (or image) */
+/* ------------------------------------ */
+.map-container {
+    max-width: 900px; 
+    margin: 0 auto; /* Center the map */
+    height: 400px; /* Set a height for the map */
+    background-color: #f1f1f1;
+    border-radius: 10px; 
+    margin-bottom: 3%; /* Space below map */
+}
+
+/* Map background image styling */
+.map {
+    background-image: url('../assets/images/backgrounds/word-map.png'); /* Background image for the map */
+    background-size: cover; /* Cover the entire map container */
+    background-position: center; 
+    height: 100%; /* Full height of the container */
+    border-radius: 10px; 
+}
+
+/* ------------------------------------ */
+/* Introduction Section: For intro text */
+/* ------------------------------------ */
+.introduction {
+    text-align: center; 
+    margin: 40px 0; /* Vertical margin for spacing */
+}
+
+/* Introduction heading styling */
+.introduction h1 {
+    font-size: 2.5rem; 
+    color: #333; 
+    margin-bottom: 10px; /* Space below heading */
+}
+
+/* ------------------------------------ */
+/* Contact Form Section */
+/* ------------------------------------ */
+.contact-form-section {
+    display: flex; 
+    justify-content: center; 
+    padding: 3rem 1rem; 
+}
+
+/* Contact form container styling */
+.contact-form {
+    width: 100%; 
+    max-width: 600px; 
+    background-color: #ffffff; 
+    padding: 2rem; 
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1); /* Soft shadow effect */
+    border-radius: 12px; 
+    margin-bottom: 5%; /* Space below form */
+}
+
+/* ------------------------------------ */
+/* Form Element Styling */
+/* ------------------------------------ */
+.contact-form label {
+    font-weight: 600; 
+    margin-bottom: 8px; /* Space below label */
+    display: block; /* Make labels block elements */
+    color: #333; 
+}
+
+/* Text input, email input, and textarea styling */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form textarea {
+    width: 100%; 
+    padding: 12px; 
+    margin-bottom: 20px; 
+    border-radius: 8px; 
+    border: 1px solid #ccc; 
+    font-size: 1rem; 
+    box-sizing: border-box; /* Include padding and border in element's width */
+    transition: border-color 0.3s ease; /* Smooth transition on focus */
+}
+
+/* Focus state for input fields */
+.contact-form input[type="text"]:focus,
+.contact-form input[type="email"]:focus,
+.contact-form input[type="tel"]:focus,
+.contact-form textarea:focus {
+    border-color: #4CAF50; 
+    outline: none; 
+}
+
+/* Textarea styling */
+.contact-form textarea {
+    resize: vertical; /* Allow vertical resizing */
+}
+
+/* ------------------------------------ */
+/* Submit Button Styling */
+/* ------------------------------------ */
+.contact-form button {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white; 
+    padding: 12px; /* Padding inside button */
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 1.2rem; 
+    font-weight: bold; 
+    transition: background-color 0.3s ease; /* Smooth transition on hover */
+}
+
+/* Hover effect for submit button */
+.contact-form button:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
