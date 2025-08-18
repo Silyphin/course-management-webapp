@@ -1,4 +1,4 @@
-# DSC102 Course Management System
+# Course Management System
 
 A web-based course management system built for educational institutions to showcase courses, manage registrations, and handle student inquiries.
 
@@ -175,5 +175,6 @@ This project is for educational purposes only.
 Created as part of DSC102 coursework - Web Development Fundamentals
 
 ---
+
 
 **Note**: Remember to start XAMPP Apache service before accessing the application!
